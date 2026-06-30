@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR4c0090/SBCK/v1/juan/20
+seq: 20
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 唐甫里先生文集卷二十甫里先生吾􅀖先賢也出處大節已見本傳獨著述散漫未有善本今傳于丗者笠澤叢書松陵集以篇計之僅四百八十一茵居其郷誦其文且和其絶句百八十餘首遂扵文籍中裒集得一百七十一篇合叢書松陵集計六百五十二篇凢可􅂇
+  hash: sha256:c952b9eec4515558322791b6db653a4d87ec5aac691421050084dbe8e6807014
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4c0090_SBCK_020-1a}
+metadata:
+  title: 唐甫里先生文集
+  edition:
+    short: SBCK
+    label: 【四部叢刊】
+  date: '2015-09-11 08:38:14.751510'
+  source:
+    repository: kanripo
+    path: KR4c0090/KR4c0090_020.txt
+hash: sha256:96fec62a36a128de7d86d7e4ab81785fbc3276a714ac8567003371af0f857b1e
