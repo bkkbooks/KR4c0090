@@ -59,17 +59,20 @@ markers:
       ', id: KR4c0090_krp_020-bkkkrnewl5}
   - {type: line-break, offset: 57, content: '', id: KR4c0090_SBCK_020-1a05}
   - {type: variant, offset: 61, length: 1, content: 郷, WYG: 鄉}
+  - {type: substitution, offset: 61, original: 郷, replacement: 鄉, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19672}}
   - {type: 'kr:newline', offset: 73, content: '
 
       ', id: KR4c0090_krp_020-bkkkrnewl6}
   - {type: line-break, offset: 73, content: '', id: KR4c0090_SBCK_020-1a06}
   - {type: variant, offset: 76, length: 1, content: 扵, WYG: 於}
+  - {type: substitution, offset: 76, original: 扵, replacement: 于, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20172}}
   - {type: 'kr:newline', offset: 89, content: '
 
       ', id: KR4c0090_krp_020-bkkkrnewl7}
   - {type: line-break, offset: 89, content: '', id: KR4c0090_SBCK_020-1a07}
   - {type: page-break, offset: 94, content: '', id: KR4c0090_WYG_020-14a, image: WYG1083/WYG1083-0415a.png}
   - {type: variant, offset: 102, length: 1, content: 凢, WYG: 凡}
+  - {type: substitution, offset: 102, original: 凢, replacement: 凡, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16173}}
   - {type: variant, offset: 104, length: 1, content: 助, SBCK: 􅂇}
   - {type: 'kr:newline', offset: 105, content: '
 
@@ -83,4 +86,4 @@ markers:
   - {type: page-break, offset: 105, content: '', id: KR4c0090_WYG_020-15a, image: WYG1083/WYG1083-0415c.png}
   - {type: page-break, offset: 105, content: '', id: KR4c0090_WYG_020-15b, image: WYG1083/WYG1083-0415d.png}
   back: []
-hash: sha256:481d121bdc693a6c4e8cb8d20816519a9af5fb866794b2fa1ec9b875c8720b68
+hash: sha256:a00d2ec0aa19447131dede8781762a0ad1eae56d9d65aa6468ed22a9ed416321

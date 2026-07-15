@@ -61,87 +61,213 @@ assets:
   - {seq: 19, role: markers, filename: assets/KR4c0090_019-WYG.markers.yaml, hash: 'sha256:66bc85d567a2dda55fff3ea7fb2af499f02ebbab896a69ce8fa4be5860b3c149'}
   - {seq: 20, role: markers, filename: assets/KR4c0090_020-WYG.markers.yaml, hash: 'sha256:cacc824b541000b518b6474b3debe236708d2a1dfbb756faf5441a3270b1dbfc'}
 table_of_contents:
-- ref: {seq: 0, marker_id: KR4c0090_WYG_000-1a, span: [body, 0, 965]}
+- ref:
+    seq: 0
+    marker_id: KR4c0090_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 965
   label: juan 000
   type: section
   level: 1
-- ref: {seq: 1, marker_id: KR4c0090_WYG_001-1a, span: [body, 0, 3968]}
+- ref:
+    seq: 1
+    marker_id: KR4c0090_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 3968
   label: juan 001
   type: section
   level: 1
-- ref: {seq: 2, marker_id: KR4c0090_WYG_002-1a, span: [body, 0, 4166]}
+- ref:
+    seq: 2
+    marker_id: KR4c0090_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 4166
   label: juan 002
   type: section
   level: 1
-- ref: {seq: 3, marker_id: KR4c0090_WYG_003-1a, span: [body, 0, 4203]}
+- ref:
+    seq: 3
+    marker_id: KR4c0090_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 4203
   label: juan 003
   type: section
   level: 1
-- ref: {seq: 4, marker_id: KR4c0090_WYG_004-1a, span: [body, 0, 2416]}
+- ref:
+    seq: 4
+    marker_id: KR4c0090_WYG_004-1a
+    span:
+    - body
+    - 0
+    - 2416
   label: juan 004
   type: section
   level: 1
-- ref: {seq: 5, marker_id: KR4c0090_WYG_005-1a, span: [body, 0, 2299]}
+- ref:
+    seq: 5
+    marker_id: KR4c0090_WYG_005-1a
+    span:
+    - body
+    - 0
+    - 2299
   label: juan 005
   type: section
   level: 1
-- ref: {seq: 6, marker_id: KR4c0090_WYG_005-11b, span: [body, 0, 2578]}
+- ref:
+    seq: 6
+    marker_id: KR4c0090_WYG_005-11b
+    span:
+    - body
+    - 0
+    - 2578
   label: juan 006
   type: section
   level: 1
-- ref: {seq: 7, marker_id: KR4c0090_WYG_006-12b, span: [body, 0, 1470]}
+- ref:
+    seq: 7
+    marker_id: KR4c0090_WYG_006-12b
+    span:
+    - body
+    - 0
+    - 1470
   label: juan 007
   type: section
   level: 1
-- ref: {seq: 8, marker_id: KR4c0090_WYG_007-9b, span: [body, 0, 3336]}
+- ref:
+    seq: 8
+    marker_id: KR4c0090_WYG_007-9b
+    span:
+    - body
+    - 0
+    - 3336
   label: juan 008
   type: section
   level: 1
-- ref: {seq: 9, marker_id: KR4c0090_WYG_009-1a, span: [body, 0, 3321]}
+- ref:
+    seq: 9
+    marker_id: KR4c0090_WYG_009-1a
+    span:
+    - body
+    - 0
+    - 3321
   label: juan 009
   type: section
   level: 1
-- ref: {seq: 10, marker_id: KR4c0090_WYG_009-13b, span: [body, 0, 3369]}
+- ref:
+    seq: 10
+    marker_id: KR4c0090_WYG_009-13b
+    span:
+    - body
+    - 0
+    - 3369
   label: juan 010
   type: section
   level: 1
-- ref: {seq: 11, marker_id: KR4c0090_WYG_011-1a, span: [body, 0, 3241]}
+- ref:
+    seq: 11
+    marker_id: KR4c0090_WYG_011-1a
+    span:
+    - body
+    - 0
+    - 3241
   label: juan 011
   type: section
   level: 1
-- ref: {seq: 12, marker_id: KR4c0090_WYG_012-1a, span: [body, 0, 2620]}
+- ref:
+    seq: 12
+    marker_id: KR4c0090_WYG_012-1a
+    span:
+    - body
+    - 0
+    - 2620
   label: juan 012
   type: section
   level: 1
-- ref: {seq: 13, marker_id: KR4c0090_WYG_013-1a, span: [body, 0, 3158]}
+- ref:
+    seq: 13
+    marker_id: KR4c0090_WYG_013-1a
+    span:
+    - body
+    - 0
+    - 3158
   label: juan 013
   type: section
   level: 1
-- ref: {seq: 14, marker_id: KR4c0090_WYG_014-1a, span: [body, 0, 3384]}
+- ref:
+    seq: 14
+    marker_id: KR4c0090_WYG_014-1a
+    span:
+    - body
+    - 0
+    - 3384
   label: juan 014
   type: section
   level: 1
-- ref: {seq: 15, marker_id: KR4c0090_WYG_014-12b, span: [body, 0, 3599]}
+- ref:
+    seq: 15
+    marker_id: KR4c0090_WYG_014-12b
+    span:
+    - body
+    - 0
+    - 3599
   label: juan 015
   type: section
   level: 1
-- ref: {seq: 16, marker_id: KR4c0090_WYG_015-12b, span: [body, 0, 3735]}
+- ref:
+    seq: 16
+    marker_id: KR4c0090_WYG_015-12b
+    span:
+    - body
+    - 0
+    - 3735
   label: juan 016
   type: section
   level: 1
-- ref: {seq: 17, marker_id: KR4c0090_WYG_016-13b, span: [body, 0, 3416]}
+- ref:
+    seq: 17
+    marker_id: KR4c0090_WYG_016-13b
+    span:
+    - body
+    - 0
+    - 3416
   label: juan 017
   type: section
   level: 1
-- ref: {seq: 18, marker_id: KR4c0090_WYG_018-1a, span: [body, 0, 3984]}
+- ref:
+    seq: 18
+    marker_id: KR4c0090_WYG_018-1a
+    span:
+    - body
+    - 0
+    - 3984
   label: juan 018
   type: section
   level: 1
-- ref: {seq: 19, marker_id: KR4c0090_WYG_018-14b, span: [body, 0, 4087]}
+- ref:
+    seq: 19
+    marker_id: KR4c0090_WYG_018-14b
+    span:
+    - body
+    - 0
+    - 4087
   label: juan 019
   type: section
   level: 1
-- ref: {seq: 20, marker_id: KR4c0090_WYG_020-1a, span: [body, 0, 4570]}
+- ref:
+    seq: 20
+    marker_id: KR4c0090_WYG_020-1a
+    span:
+    - body
+    - 0
+    - 4570
   label: juan 020
   type: section
   level: 1

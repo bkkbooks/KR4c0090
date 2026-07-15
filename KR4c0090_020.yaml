@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 唐甫里先生文集卷二十甫里先生吾邦先賢也出處大節已見本傳獨著述散漫未有善本今傳于丗者笠澤叢書松陵集以篇計之僅四百八十一茵居其郷誦其文且和其絶句百八十餘首遂扵文籍中裒集得一百七十一篇合叢書松陵集計六百五十二篇凢可助
-  hash: sha256:4e9644bd7a720af284ca7feb4e09e7f79afe59935c0a8e840e4f980ae7c862b8
+  text: 唐甫里先生文集卷二十甫里先生吾邦先賢也出處大節已見本傳獨著述散漫未有善本今傳于丗者笠澤叢書松陵集以篇計之僅四百八十一茵居其鄉誦其文且和其絶句百八十餘首遂于文籍中裒集得一百七十一篇合叢書松陵集計六百五十二篇凡可助
+  hash: sha256:c5f38f8568207cde15c60d9a10558b514f1fa204ed1eefca472ef5dffd4fa9b2
   markers:
   - {type: page-break, offset: 0, content: '', id: KR4c0090_SBCK_020-1a}
 metadata:
@@ -17,4 +17,4 @@ metadata:
   source:
     repository: kanripo
     path: KR4c0090/KR4c0090_020.txt
-hash: sha256:51f05818c920ff3008b46be174726bea003b2a19d49aae4fa6e20683ba5d65bc
+hash: sha256:4d1382e20e6fdda7fcf44f858c16a5c6ab7c915509eae7d3d3134cdb023f18f9
